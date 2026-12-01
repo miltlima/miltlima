@@ -57,6 +57,7 @@
 ```text
 - Terraform
 - Kubernetes
+- Service Mesh
 - Keda
 - Helm
 - Kustomize
